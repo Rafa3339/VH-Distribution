@@ -5,10 +5,6 @@ file = ".nojekyll"
 hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
-file = "README.md"
-hash = "15b70c11f8873be6ef559f6801dbb1c6ca365ba225ba124e784f1bfdad269988"
-
-[[files]]
 file = "config/ChunkyMcChunkFace-common.toml"
 hash = "3a453d16e5d2c6150a87b979a0871889226aa7217588fc494ab39f5e4ef29bb5"
 
