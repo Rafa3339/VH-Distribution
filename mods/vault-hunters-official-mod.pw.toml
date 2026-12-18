@@ -1,0 +1,13 @@
+name = "The Vault Mod (Standalone)"
+filename = "the_vault-1.18.2-22.0.1-remastered.7226.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "104df825dc8721adfa781a9a309fbf64da14b7e8"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9761351
+project-id = 458203

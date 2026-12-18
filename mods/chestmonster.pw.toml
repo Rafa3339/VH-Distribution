@@ -1,0 +1,13 @@
+name = "Chestmonster"
+filename = "chestmonster-1.18.2-1.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e2751089e876519209f525ff2b3eec42d2eb9b77"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9690964
+project-id = 1557354

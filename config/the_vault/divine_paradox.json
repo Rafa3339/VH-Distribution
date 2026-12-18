@@ -1,0 +1,65 @@
+{
+  "tasks": [],
+  "levels": [
+    {
+      "level": 0,
+      "goalCount": {
+        "type": "constant",
+        "count": 4
+      },
+      "itemCount": {
+        "type": "uniform",
+        "min": 12,
+        "max": 24
+      }
+    },
+    {
+      "level": 60,
+      "goalCount": {
+        "type": "constant",
+        "count": 4
+      },
+      "itemCount": {
+        "type": "uniform",
+        "min": 25,
+        "max": 40
+      }
+    },
+    {
+      "level": 80,
+      "goalCount": {
+        "type": "constant",
+        "count": 4
+      },
+      "itemCount": {
+        "type": "uniform",
+        "min": 24,
+        "max": 48
+      }
+    },
+    {
+      "level": 90,
+      "goalCount": {
+        "type": "constant",
+        "count": 4
+      },
+      "itemCount": {
+        "type": "uniform",
+        "min": 32,
+        "max": 62
+      }
+    },
+    {
+      "level": 100,
+      "goalCount": {
+        "type": "constant",
+        "count": 4
+      },
+      "itemCount": {
+        "type": "uniform",
+        "min": 54,
+        "max": 90
+      }
+    }
+  ]
+}

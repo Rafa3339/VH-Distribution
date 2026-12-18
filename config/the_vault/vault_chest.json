@@ -1,0 +1,95 @@
+{
+  "RARITY_DISTRIBUTION": {
+    "COMMON": 1.0,
+    "RARE": 0.3,
+    "EPIC": 0.1,
+    "OMEGA": 0.03
+  },
+  "MOB_TRAP_EFFECTS": [
+    {
+      "name": "Mob Trap"
+    }
+  ],
+  "EXPLOSION_EFFECTS": [
+    {
+      "radius": 4.0,
+      "fuseTicks": 60,
+      "name": "Explosion"
+    }
+  ],
+  "POTION_CLOUD_EFFECTS": [
+    {
+      "potions": [
+        "minecraft:strong_poison"
+      ],
+      "name": "Poison",
+      "radius": 4.0,
+      "windupTicks": 30,
+      "spreadTicks": 40,
+      "poisonDamageMultiplier": 0.2625
+    }
+  ],
+  "TELEPORT_TRAP_EFFECTS": [
+    {
+      "range": 6,
+      "attempts": 18,
+      "name": "Teleport Trap"
+    }
+  ],
+  "MANA_STEALER_TRAP_EFFECTS": [
+    {
+      "radius": 5.0,
+      "manaShare": 0.3,
+      "name": "Mana Stealer"
+    }
+  ],
+  "LEVELS": [
+    {
+      "level": 0,
+      "probability": 0.05,
+      "pool": [
+        {
+          "value": "Explosion",
+          "weight": 4
+        },
+        {
+          "value": "Mob Trap",
+          "weight": 4
+        },
+        {
+          "value": "Poison",
+          "weight": 4
+        },
+        {
+          "value": "Mana Stealer",
+          "weight": 4
+        },
+        {
+          "value": "Minefield",
+          "weight": 4
+        },
+        {
+          "value": "Gateway",
+          "weight": 4
+        }
+      ]
+    }
+  ],
+  "MINEFIELD_TRAP_EFFECTS": [
+    {
+      "count": 5,
+      "fuseTicks": 100,
+      "radius": 2.5,
+      "damageMultiplier": 0.5,
+      "name": "Minefield"
+    }
+  ],
+  "GATEWAY_TRAP_EFFECTS": [
+    {
+      "mobPredicate": "@the_vault:horde",
+      "minimumCount": 3,
+      "maximumCount": 20,
+      "name": "Gateway"
+    }
+  ]
+}

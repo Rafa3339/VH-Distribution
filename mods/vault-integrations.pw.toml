@@ -1,0 +1,13 @@
+name = "Vault Integrations"
+filename = "vaultintegrations-1.18.2-1.0.22.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "5257967da6f256428f3e650160e5fc096009bfc6"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9761384
+project-id = 867003

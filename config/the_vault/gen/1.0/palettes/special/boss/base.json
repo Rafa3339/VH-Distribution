@@ -1,0 +1,26 @@
+{
+  "tile_processors": [
+    {
+      "type": "weighted_target",
+      "target": "the_vault:placeholder[type=objective]",
+      "output": [
+        {
+          "block": "the_vault:rune_pillar",
+          "boss": [
+            {
+              "id": "the_vault:boogieman_boss",
+              "weight": 1
+            },
+            {
+              "id": "the_vault:golem_boss",
+              "weight": 1
+            }
+          ],
+          "weight": 1
+        }
+      ]
+    }
+  ],
+  "entity_processors": [],
+  "decorators": []
+}

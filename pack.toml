@@ -1,0 +1,13 @@
+name = "Vault Hunters BSI"
+author = "Rafael"
+version = "4.0.1.1"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "39e4a6a7ac48536f3210be5d5aa1f929c0c96917ff994f2ebb694eb7b936156c"
+
+[versions]
+forge = "40.3.11"
+minecraft = "1.18.2"
