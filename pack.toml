@@ -1,12 +1,12 @@
 name = "Vault Hunters BSI"
-author = "Rafael"
+author = "Rafa"
 version = "4.0.1.1"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "3a585c5497322d3b7d22e54718caf4d4c9e3f8ba36cc35a340d753d5887d9c6a"
+hash = "a9eac5f74a4cbda6bacdc67feca73c4080244def3680746fc978a0122cd34cac"
 
 [versions]
 forge = "40.3.11"
