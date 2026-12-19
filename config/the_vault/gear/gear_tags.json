@@ -1,0 +1,634 @@
+{
+  "tags": {
+    "Resistance": {
+      "tags": [
+        "focusResistance"
+      ],
+      "display": "Resistance",
+      "color": 16760832,
+      "weight": 10,
+      "affixType": ["PREFIX"]
+    },
+    "Lucky Hit": {
+      "tags": [
+        "focusLuckyHitChance"
+      ],
+      "display": "Lucky Hit",
+      "color": 7206307,
+      "weight": 10,
+      "affixType": ["PREFIX","SUFFIX"]
+    },
+    "Chilling Cloud": {
+      "tags": [
+        "focusChillingCloud"
+      ],
+      "display": "Chilling Cloud",
+      "color": 3138042,
+      "weight": 10,
+      "affixType": ["SUFFIX"]
+    },
+    "Heart Frag Change": {
+      "tags": [
+        "focusHitHearts"
+      ],
+      "display": "Heart Frag Chance",
+      "color": 2293541,
+      "weight": 10,
+      "affixType": ["PREFIX"]
+    },
+    "Poison Cloud": {
+      "tags": [
+        "focusPoisonCloud"
+      ],
+      "display": "Poison Cloud",
+      "color": 4236591,
+      "weight": 10,
+      "affixType": ["SUFFIX"]
+    },
+    "Healing Cloud": {
+      "tags": [
+        "focusHealingCloud"
+      ],
+      "display": "Healing Cloud",
+      "color": 16150747,
+      "weight": 10,
+      "affixType": ["SUFFIX"]
+    },
+    "Health": {
+      "tags": [
+        "focusHealth"
+      ],
+      "display": "Health",
+      "color": 2293541,
+      "weight": 10,
+      "affixType": ["PREFIX"]
+    },
+    "HealingEff": {
+      "tags": [
+        "focusHealingEff"
+      ],
+      "display": "Healing Efficiency",
+      "color": 9371426,
+      "weight": 10,
+      "affixType": ["SUFFIX"]
+    },
+    "Armor": {
+      "tags": [
+        "focusArmor"
+      ],
+      "display": "Armor",
+      "color": 4766456,
+      "weight": 10,
+      "affixType": ["PREFIX"]
+    },
+    "ManaRegen": {
+      "tags": [
+        "focusManaRegen"
+      ],
+      "display": "Mana Regeneration",
+      "color": 65535,
+      "weight": 10,
+      "affixType": ["SUFFIX"]
+    },
+    "Trap Disarming": {
+      "tags": [
+        "focusTrapDisarming"
+      ],
+      "display": "Trap Disarming",
+      "color": 8471551,
+      "weight": 10,
+      "affixType": ["SUFFIX"]
+    },
+    "Cooldown": {
+      "tags": [
+        "focusCooldown"
+      ],
+      "display": "Cooldown",
+      "color": 63668,
+      "weight": 10,
+      "affixType": ["SUFFIX"]
+    },
+    "Durability": {
+      "tags": [
+        "focusDurability"
+      ],
+      "display": "Durability",
+      "color": 14668030,
+      "weight": 10,
+      "affixType": ["PREFIX","SUFFIX"]
+    },
+    "Damage": {
+      "tags": [
+        "focusDamage"
+      ],
+      "display": "Damage Percentile",
+      "color": 16739072,
+      "weight": 10,
+      "affixType": ["PREFIX"]
+    },
+    "Soul Hunting": {
+      "tags": [
+        "focusSoulChance"
+      ],
+      "display": "Soul Quantity",
+      "color": 4653308,
+      "weight": 10,
+      "affixType": ["PREFIX","SUFFIX"]
+    },
+    "Chaining": {
+      "tags": [
+        "focusChaining"
+      ],
+      "display": "Chaining",
+      "color": 6119096,
+      "weight": 10,
+      "affixType": ["PREFIX"]
+    },
+    "ManaPercentile": {
+      "tags": [
+        "focusManaPercentile"
+      ],
+      "display": "Max Mana Percentile",
+      "color": 65535,
+      "weight": 10,
+      "affixType": ["PREFIX"]
+    },
+    "MiningSpeed": {
+      "tags": [
+        "focusMiningSpeed"
+      ],
+      "display": "Mining Speed",
+      "color": 4766456,
+      "weight": 10,
+      "affixType": ["PREFIX"]
+    },
+    "Copiously": {
+      "tags": [
+        "focusCopiously"
+      ],
+      "display": "Copiously",
+      "color": 16205696,
+      "weight": 10,
+      "affixType": ["SUFFIX"]
+    },
+    "MagnetRange": {
+      "tags": [
+        "focusMagnetRange"
+      ],
+      "display": "Pickup Range",
+      "color": 16364415,
+      "weight": 10,
+      "affixType": ["PREFIX"]
+    },
+    "MagnetVelocity": {
+      "tags": [
+        "focusMagnetVelocity"
+      ],
+      "display": "Pull Speed",
+      "color": 14608287,
+      "weight": 10,
+      "affixType": ["PREFIX"]
+    },
+    "AttackDamage": {
+      "tags": [
+        "focusAttackDamage"
+      ],
+      "display": "Attack Damage",
+      "color": 13116966,
+      "weight": 10,
+      "affixType": ["SUFFIX"]
+    },
+    "Stunning": {
+      "tags": [
+        "focusStun"
+      ],
+      "display": "Stunning",
+      "color": 1681124,
+      "weight": 10,
+      "affixType": ["SUFFIX"]
+    },
+    "Shocking": {
+      "tags": [
+        "focusShocking"
+      ],
+      "display": "Shocking",
+      "color": 13819995,
+      "weight": 10,
+      "affixType": ["SUFFIX"]
+    },
+    "ThornsDamage": {
+      "tags": [
+        "focusThornsDamage"
+      ],
+      "display": "Thorns Damage",
+      "color": 15507136,
+      "weight": 10,
+      "affixType": ["PREFIX"]
+    },
+    "DamageChampion": {
+      "tags": [
+        "focusDamageChampion"
+      ],
+      "display": "Champion Damage",
+      "color": 6213132,
+      "weight": 10,
+      "affixType": ["PREFIX"]
+    },
+    "DamageDungeon": {
+      "tags": [
+        "focusDamageDungeon"
+      ],
+      "display": "Dungeon Damage",
+      "color": 823502,
+      "weight": 10,
+      "affixType": ["PREFIX"]
+    },
+    "DamageTank": {
+      "tags": [
+        "focusDamageTank"
+      ],
+      "display": "Tank Damage",
+      "color": 13513996,
+      "weight": 10,
+      "affixType": ["PREFIX"]
+    },
+    "DamageHorde": {
+      "tags": [
+        "focusDamageHorde"
+      ],
+      "display": "Horde Damage",
+      "color": 13094412,
+      "weight": 10,
+      "affixType": ["PREFIX"]
+    },
+    "DamageAssassin": {
+      "tags": [
+        "focusDamageAssassin"
+      ],
+      "display": "Assassin Damage",
+      "color": 11881191,
+      "weight": 10,
+      "affixType": ["PREFIX"]
+    },
+    "DamageDweller": {
+      "tags": [
+        "focusDamageDweller"
+      ],
+      "display": "Dweller Damage",
+      "color": 15895195,
+      "weight": 10,
+      "affixType": ["PREFIX"]
+    },
+    "ItemQuantity": {
+      "tags": [
+        "focusItemQuantity"
+      ],
+      "display": "Item Quantity",
+      "color": 15239698,
+      "weight": 10,
+      "affixType": ["SUFFIX"]
+    },
+    "ItemRarity": {
+      "tags": [
+        "focusItemRarity"
+      ],
+      "display": "Item Rarity",
+      "color": 15054873,
+      "weight": 10,
+      "affixType": ["SUFFIX"]
+    },
+    "AOE": {
+      "tags": [
+        "focusEffectRadius"
+      ],
+      "display": "Area Of Effect",
+      "color": 15319925,
+      "weight": 10,
+      "affixType": ["SUFFIX"]
+    },
+    "Reach": {
+      "tags": [
+        "focusReach"
+      ],
+      "display": "Reach",
+      "color": 8706047,
+      "weight": 5,
+      "affixType": ["PREFIX"]
+    },
+    "AbilityDamage": {
+      "tags": [
+        "focusAbilityDamage"
+      ],
+      "display": "Ability Power Percentile",
+      "color": 16711883,
+      "weight": 10,
+      "affixType": ["PREFIX"]
+    },
+    "AbilityPower": {
+      "tags": [
+        "focusAP"
+      ],
+      "display": "Ability Power",
+      "color": 16711883,
+      "weight": 10,
+      "affixType": ["SUFFIX"]
+    },
+    "AttackSpeed": {
+      "tags": [
+        "focusAttackSpeedPercent"
+      ],
+      "display": "Attack Speed",
+      "color": 16570215,
+      "weight": 10,
+      "affixType": ["SUFFIX"]
+    },
+    "Avoidance": {
+      "tags": [
+        "focusEffAvoidance"
+      ],
+      "display": "Effect Avoidance",
+      "color": 16570215,
+      "weight": 10,
+      "affixType": ["PREFIX","SUFFIX"]
+    },
+    "KnockbackResistance": {
+      "tags": [
+        "focusKnockbackRes"
+      ],
+      "display": "Knockback Resistance",
+      "color": 16570215,
+      "weight": 10,
+      "affixType": ["PREFIX","SUFFIX"]
+    },
+    "EffectDuration": {
+      "tags": [
+        "focusDuration"
+      ],
+      "display": "Effect Duration",
+      "color": 11389439,
+      "weight": 10,
+      "affixType": ["SUFFIX"]
+    },
+    "AttackRange": {
+      "tags": [
+        "focusAttackRange"
+      ],
+      "display": "Attack Range",
+      "color": 8706047,
+      "weight": 10,
+      "affixType": ["SUFFIX"]
+    },
+    "DurabilityReduction": {
+      "tags": [
+        "focusDurabilityReduction"
+      ],
+      "display": "Durability Damage Reduction",
+      "color": 6936207,
+      "weight": 10,
+      "affixType": ["PREFIX"]
+    },
+    "AbilityLevelHeal": {
+      "tags": [
+        "focusAbilityLevelHeal"
+      ],
+      "display": "Heal, Group Heal and Cleanse Levels",
+      "color": 14076214,
+      "weight": 10,
+      "affixType": ["PREFIX","SUFFIX"]
+    },
+    "AbilityLevelDash": {
+      "tags": [
+        "focusAbilityLevelDash"
+      ],
+      "display": "Dash, Bullet and Warp Levels",
+      "color": 14076214,
+      "weight": 10,
+      "affixType": ["PREFIX","SUFFIX"]
+    },
+    "AbilityLevelNova": {
+      "tags": [
+        "focusAbilityLevelNova"
+      ],
+      "display": "Nova, Frost Nova and Poison Nova Levels",
+      "color": 14076214,
+      "weight": 10,
+      "affixType": ["PREFIX","SUFFIX"]
+    },
+    "AbilityLevelGhost_Walk": {
+      "tags": [
+        "focusAbilityLevelGhost_Walk"
+      ],
+      "display": "Ghost Walk and Spirit Walk Levels",
+      "color": 14076214,
+      "weight": 10,
+      "affixType": ["PREFIX","SUFFIX"]
+    },
+    "AbilityLevelMega_Jump": {
+      "tags": [
+        "focusAbilityLevelMega_Jump"
+      ],
+      "display": "Mega Jump, Springboard and Hangtime Levels",
+      "color": 14076214,
+      "weight": 10,
+      "affixType": ["PREFIX","SUFFIX"]
+    },
+    "AbilityLevelRampage": {
+      "tags": [
+        "focusAbilityLevelRampage"
+      ],
+      "display": "Rampage, Bloodlust, Berserker and Instinct Levels",
+      "color": 14076214,
+      "weight": 10,
+      "affixType": ["PREFIX","SUFFIX"]
+    },
+    "AbilityLevelSmite": {
+      "tags": [
+        "focusAbilityLevelSmite"
+      ],
+      "display": "Smite, Archon and Blast Wave Levels",
+      "color": 14076214,
+      "weight": 10,
+      "affixType": ["PREFIX","SUFFIX"]
+    },
+    "AbilityLevelEmpower": {
+      "tags": [
+        "focusAbilityLevelEmpower"
+      ],
+      "display": "Empower, Ice Armor and Entropic Bind Levels",
+      "color": 14076214,
+      "weight": 10,
+      "affixType": ["PREFIX","SUFFIX"]
+    },
+    "AbilityLevelVein_Miner": {
+      "tags": [
+        "focusAbilityLevelVein_Miner"
+      ],
+      "display": "Vein Miner, Finesse Miner and Void Miner Levels",
+      "color": 14076214,
+      "weight": 10,
+      "affixType": ["PREFIX","SUFFIX"]
+    },
+    "AbilityLevelHunter": {
+      "tags": [
+        "focusAbilityLevelHunter"
+      ],
+      "display": "Hunter and Hunter: Javelin Levels",
+      "color": 14076214,
+      "weight": 10,
+      "affixType": ["PREFIX","SUFFIX"]
+    },
+    "AbilityLevelMana_Shield": {
+      "tags": [
+        "focusAbilityLevelMana_Shield"
+      ],
+      "display": "Mana Shield and Mana Barrier Levels",
+      "color": 14076214,
+      "weight": 10,
+      "affixType": ["PREFIX","SUFFIX"]
+    },
+    "AbilityLevelRetribution": {
+      "tags": [
+        "focusAbilityLevelRetribution"
+      ],
+      "display": "Shield Bash, Bulwark and Battering Ram Levels",
+      "color": 14076214,
+      "weight": 10,
+      "affixType": ["PREFIX","SUFFIX"]
+    },
+    "AbilityLevelImplode": {
+      "tags": [
+        "focusAbilityLevelImplode"
+      ],
+      "display": "Implode and Life Tap Levels",
+      "color": 14076214,
+      "weight": 10,
+      "affixType": ["PREFIX","SUFFIX"]
+    },
+    "AbilityLevelTaunt": {
+      "tags": [
+        "focusAbilityLevelTaunt"
+      ],
+      "display": "Taunt, Fear and Decoy Levels",
+      "color": 14076214,
+      "weight": 10,
+      "affixType": ["PREFIX","SUFFIX"]
+    },
+    "AbilityLevelStonefall": {
+      "tags": [
+        "focusAbilityLevelStonefall"
+      ],
+      "display": "Stonefall, Hero's Landing and Coldsnap Levels",
+      "color": 14076214,
+      "weight": 10,
+      "affixType": ["PREFIX","SUFFIX"]
+    },
+    "AbilityLevelTotem": {
+      "tags": [
+        "focusAbilityLevelTotem"
+      ],
+      "display": "Rejuvenation Totem, Wrath Totem, Spirit Totem and Hatred Totem Levels",
+      "color": 14076214,
+      "weight": 10,
+      "affixType": ["PREFIX","SUFFIX"]
+    },
+    "AbilityLevelJavelin": {
+      "tags": [
+        "focusAbilityLevelJavelin"
+      ],
+      "display": "Javelin, Piercing Javelin and Scatter Javelin Levels",
+      "color": 14076214,
+      "weight": 10,
+      "affixType": ["PREFIX","SUFFIX"]
+    },
+    "AbilityLevelShell": {
+      "tags": [
+        "focusAbilityLevelShell"
+      ],
+      "display": "Shell, Porcupine and Quill Levels",
+      "color": 14076214,
+      "weight": 10,
+      "affixType": ["PREFIX","SUFFIX"]
+    },
+    "AbilityLevelFireball": {
+      "tags": [
+        "focusAbilityLevelFireball"
+      ],
+      "display": "Fireball, Fire Volley and Fireshot Levels",
+      "color": 14076214,
+      "weight": 10,
+      "affixType": ["PREFIX","SUFFIX"]
+    },
+    "AbilityLevelStorm_Arrow": {
+      "tags": [
+        "focusAbilityLevelStorm_Arrow"
+      ],
+      "display": "Storm Arrow and Meteor Arrow Levels",
+      "color": 14076214,
+      "weight": 10,
+      "affixType": ["PREFIX","SUFFIX"]
+    },
+    "AbilityLevelBattle_Cry": {
+      "tags": [
+        "focusAbilityLevelBattle_Cry"
+      ],
+      "display": "Battle Cry, Spectral Cry and Lucky Cry Levels",
+      "color": 14076214,
+      "weight": 10,
+      "affixType": ["PREFIX","SUFFIX"]
+    },
+    "AbilityLevelIce_Bolt": {
+      "tags": [
+        "focusAbilityLevelIce_Bolt"
+      ],
+      "display": "Ice Bolt, Glacial Blast and Shard Blizzard Levels",
+      "color": 14076214,
+      "weight": 10,
+      "affixType": ["PREFIX","SUFFIX"]
+    },
+    "AbilityLevelArcane": {
+      "tags": [
+        "focusAbilityLevelArcane"
+      ],
+      "display": "Arcane, Rail and Prism Levels",
+      "color": 14076214,
+      "weight": 10,
+      "affixType": ["PREFIX","SUFFIX"]
+    },
+    "AbilityLevelEarthquake": {
+      "tags": [
+        "focusAbilityLevelEarthquake"
+      ],
+      "display": "Earthquake, Singularity and Tremor Levels",
+      "color": 14076214,
+      "weight": 10,
+      "affixType": ["PREFIX","SUFFIX"]
+    },
+    "AbilityLevelChain_Lightning": {
+      "tags": [
+        "focusAbilityLevelChain_Lightning"
+      ],
+      "display": "Lightning Strike, Ball Lightning and Charged Bolts Levels",
+      "color": 14076214,
+      "weight": 10,
+      "affixType": ["PREFIX","SUFFIX"]
+    },
+    "AbilityLevelNecromancy": {
+      "tags": [
+        "focusAbilityLevelNecromancy"
+      ],
+      "display": "Necromancy, Necromancy: Archer and Necromancy: Golem Levels",
+      "color": 14076214,
+      "weight": 10,
+      "affixType": ["SUFFIX"]
+    },
+    "AbilityLevelGrenade": {
+      "tags": [
+        "focusAbilityLevelGrenade"
+      ],
+      "display": "Chaos Cube, Sticky Cube and Toxic Vial Levels",
+      "color": 14076214,
+      "weight": 10,
+      "affixType": ["PREFIX","SUFFIX"]
+    }
+  }
+}

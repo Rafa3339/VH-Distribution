@@ -1,0 +1,1456 @@
+{
+  "etchingPriceBase": 60,
+  "etchingPricePerTier": 40,
+  "dripUnlockTier": 2,
+  "house": {
+    "plainSparkPrice": 100,
+    "offersPerRethink": 3,
+    "families": {
+      "drip": {
+        "weight": 4.0,
+        "leanPerGreedTier": 0.0
+      },
+      "smiths": {
+        "weight": 2.5,
+        "leanPerGreedTier": 0.03
+      },
+      "cards": {
+        "weight": 1.0,
+        "leanPerGreedTier": 0.0
+      },
+      "catalysts": {
+        "weight": 1.5,
+        "leanPerGreedTier": -0.02
+      },
+      "etchings": {
+        "weight": 3.0,
+        "leanPerGreedTier": 0.01
+      }
+    },
+    "deals": {
+      "hisWord": {
+        "weight": 1.0,
+        "priceMin": 500,
+        "priceMax": 2000,
+        "minGreedTier": 0,
+        "leanPerGreedTier": 0.0
+      },
+      "double": {
+        "weight": 2.0,
+        "priceMin": 400,
+        "priceMax": 650,
+        "minGreedTier": 0,
+        "leanPerGreedTier": 0.03
+      },
+      "luckyThree": {
+        "weight": 2.0,
+        "priceMin": 325,
+        "priceMax": 425,
+        "minGreedTier": 0,
+        "leanPerGreedTier": -0.03
+      },
+      "bribe": {
+        "weight": 2.0,
+        "priceMin": 600,
+        "priceMax": 750,
+        "minGreedTier": 0,
+        "leanPerGreedTier": 0.0
+      },
+      "legendaryWard": {
+        "weight": 1.5,
+        "priceMin": 1400,
+        "priceMax": 1900,
+        "minGreedTier": 3,
+        "leanPerGreedTier": 0.03
+      },
+      "greaterWard": {
+        "weight": 1.5,
+        "priceMin": 500,
+        "priceMax": 700,
+        "minGreedTier": 0,
+        "leanPerGreedTier": 0.0
+      },
+      "clean": {
+        "weight": 1.0,
+        "priceMin": 1200,
+        "priceMax": 1600,
+        "minGreedTier": 4,
+        "leanPerGreedTier": 0.0
+      },
+      "restore": {
+        "weight": 1.0,
+        "priceMin": 1500,
+        "priceMax": 2200,
+        "minGreedTier": 3,
+        "leanPerGreedTier": 0.0
+      },
+      "push": {
+        "weight": 1.0,
+        "priceMin": 300,
+        "priceMax": 450,
+        "minGreedTier": 0,
+        "leanPerGreedTier": 0.0
+      },
+      "squeeze": {
+        "weight": 1.5,
+        "priceMin": 60,
+        "priceMax": 250,
+        "minGreedTier": 0,
+        "leanPerGreedTier": 0.0
+      },
+      "makeSuper": {
+        "weight": 1.0,
+        "priceMin": 300,
+        "priceMax": 600,
+        "minGreedTier": 0,
+        "leanPerGreedTier": 0.0
+      },
+      "reroll": {
+        "weight": 2.0,
+        "priceMin": 150,
+        "priceMax": 250,
+        "minGreedTier": 0,
+        "leanPerGreedTier": 0.0
+      },
+      "polish": {
+        "weight": 1.0,
+        "priceMin": 1200,
+        "priceMax": 1600,
+        "minGreedTier": 3,
+        "leanPerGreedTier": 0.03
+      }
+    },
+    "luckyThreeLevels": 3,
+    "bribeCleanAffixChancePerBribe": 0.2,
+    "bribeCleanAffixChanceCap": 0.9,
+    "squeezeSmallestSize": 1,
+    "squeezeChance": 0.35,
+    "makeSuperChance": 0.5,
+    "etchingRerollPriceGrowth": 1.35,
+    "rethinkBasePrice": 201,
+    "rethinkPriceGrowth": 1.6,
+    "hisWordLockoutRethinks": 10
+  },
+  "words": {
+    "plainSpark": "Just a plain **spark**",
+    "plainSparkBlurb": "Cheap and honest, but a fail drops a level",
+    "rethinkTitle": "I could always offer **other things**...",
+    "rethinkBlurb": "...for a bit of coin",
+    "rethinkArmed": "Click again and he rethinks",
+    "neverMind": "Never mind",
+    "confirm": "Confirm",
+    "confirmDone": "Done",
+    "sparkButton": "Spark",
+    "dripLocked": "The Drip opens at greed tier {tier}",
+    "hisWord": "My **Word** on your next drip",
+    "double": "**Double** up, or double down?",
+    "luckyThree": "A **Lucky Three** for fresh gear?",
+    "bribe": "I could **bribe** the blacksmiths",
+    "legendaryWard": "I'll keep the smiths off your **Legendaries**",
+    "greaterWard": "Hands off your **Greater** affixes",
+    "clean": "That seal? I can make it **vanish**",
+    "restore": "Bricked it at the altar? I know a **guy**",
+    "push": "That card could roll **better**",
+    "squeeze": "I could **squeeze** a catalyst",
+    "makeSuper": "Make it **Super**? Maybe.",
+    "reroll": "**Reroll** that etching?",
+    "polish": "**Polish** an etching perhaps hmm?",
+    "blurbHisWord": "Guaranteed to +1, no luck needed",
+    "blurbDouble": "A success is +2, but a failure... is the opposite",
+    "blurbLuckyThree": "Straight to +3, no luck needed",
+    "blurbBribe": "and give you a better chance at a clean seal",
+    "blurbLegendaryWard": "Your next seal won't touch them",
+    "blurbGreaterWard": "Your next seal won't touch them",
+    "blurbClean": "The seal comes off, the slot stays empty",
+    "blurbRestore": "He makes it workable again, no questions asked",
+    "blurbPush": "A new roll for it, never a worse one",
+    "blurbSqueeze": "A chance at a smaller catalyst, down to size 1",
+    "blurbMakeSuper": "A coin flip at Super",
+    "blurbReroll": "A new roll inside its tier, it could drop",
+    "blurbPolish": "A new roll inside its tier, never a worse one",
+    "hisWordDetail": "+{next}, guaranteed",
+    "doubleDetail": "{odds}% to +{up}, a fail drops it to +{down}",
+    "luckyThreeDetail": "+{next}, guaranteed",
+    "bribeDetail": "Next seal: {odds}% clean new affix",
+    "legendaryWardDetail": "Next seal skips Legendary affixes",
+    "greaterWardDetail": "Next seal skips Greater affixes",
+    "cleanDetail": "The seal comes off",
+    "restoreDetail": "Workable again",
+    "pushDetail": "{growth}% now, rolls up to {top}%",
+    "squeezeDetail": "{chance}% to shrink it to size {floor}-{top}",
+    "makeSuperDetail": "{chance}% chance, else nothing",
+    "rerollDetail": "A new roll, it could drop",
+    "polishDetail": "Same roll or better",
+    "sparkDetail": "{odds}% to +{next}",
+    "sparkDetailFall": "{odds}% to +{next}, a fail drops it to +{down}",
+    "whyHisWord": "A sure +1 on any gear, no roll. One flat price, so it shines on your best gear.",
+    "whyDouble": "One spark at the plain odds on any gear: a win is +2, a fail is -2. A flat price, a lottery ticket.",
+    "whyLuckyThree": "Gear that has never been sparked goes straight to +{levels}. A flat price, a little over three plain sparks.",
+    "whyBribe": "Rides on the item into the Artisan's Seal tab: +{step}% on the clean new affix for its next seal (normally {base}%). Bribe again and it stacks, up to {cap}%.",
+    "whyLegendaryWard": "The next seal can't replace a Legendary affix. Once per piece, until it is sealed.",
+    "whyGreaterWard": "The next seal can't replace a Greater affix. Once per piece, until it is sealed.",
+    "whyClean": "The seal comes off. If it replaced an affix, that spot becomes an empty affix slot (no new roll), ready for a Faceted Focus. If it was the bonus added row, that row goes away.",
+    "whyRestore": "A failed imbuement bricks gear. This makes it modifiable again; the downgraded affix stays as it is.",
+    "whyPush": "The greed growth rolls again between what it has and the {top}% top. Never worse.",
+    "whySqueeze": "Size eats crystal capacity, so a smaller catalyst fits more on a crystal. A {chance}% chance it shrinks to a size between {floor} and one under its size. A fail keeps it as it was. Keep going and any catalyst gets to size {floor}.",
+    "whyMakeSuper": "A {chance}% chance it turns Super (personal vaults). One catalyst or inscription at a time. A fail keeps it as it was.",
+    "whyReroll": "A new roll inside the etching's own tier range, it can go down. Found etchings only. Each reroll of the same etching costs {growth}x more.",
+    "whyPolish": "Same roll or better, never worse, and expensive on purpose. Found etchings only. Each reroll of the same etching costs {growth}x more.",
+    "whyPlainSpark": "Always here. {price} coins a spark at today's odds ({odds}% at +0, x{perLevel} per level, {floor}% floor). A fail drops one level. Shift-click sparks ten in a row.",
+    "whyRethink": "Three new deals. The price climbs every time. It resets when you beat your greed tier, or when you take Greedy's Reset at a Greed Rush wager pillar.",
+    "expectGear": "Any vault gear item",
+    "expectFreshGear": "Vault gear that was never sparked",
+    "expectUnsealed": "Unsealed vault gear",
+    "expectSealed": "Sealed vault gear",
+    "expectBricked": "Bricked vault gear",
+    "expectCard": "A Greedy Card",
+    "expectCatalyst": "A catalyst",
+    "expectSuperable": "A catalyst or an inscription",
+    "expectEtching": "A found etching",
+    "notFresh": "Fresh gear only. That one has been sparked.",
+    "cantSpark": "Nej, that one can't take a spark",
+    "alreadyWarded": "Already warded, greedy guts.",
+    "needGear": "Show me some gear, then we talk.",
+    "needSealed": "Nothing sealed on that one.",
+    "oldSeal": "That seal is older than my deals. Can't touch it.",
+    "needBricked": "That one's not bricked.",
+    "alreadySealed": "Sealed already. Clean it first.",
+    "bricked": "Bricked. Get it restored first.",
+    "noLegendary": "No Legendaries on it to guard.",
+    "noGreater": "No Greater affixes on it to guard.",
+    "bribeCapped": "The smiths are bribed enough on that one.",
+    "needCard": "Show me a Greedy Card, then we talk.",
+    "maxGrowth": "That card is already perfect.",
+    "needCatalyst": "Bring me a catalyst for that one.",
+    "tooSmall": "As small as it gets, friend.",
+    "needSuperable": "Catalysts or inscriptions, my friend.",
+    "alreadySuper": "Already Super, greedy guts.",
+    "needEtching": "Show me an etching you found.",
+    "boughtEtching": "Bought at the table? Nej, I only touch found ones.",
+    "dealDone": "Done. Pleasure doing business.",
+    "introHello": "Hallo...",
+    "introAsk": "How greedy would you like to be...",
+    "introName": "**{player}**?",
+    "introContinue": "Click to continue"
+  },
+  "voice": {
+    "greet": [
+      "Hallo! You have coins?!",
+      "Right now I can offer...",
+      "Psst... special deals, just for you.",
+      "Ah, a customer! Look, look...",
+      "Today's specials! Very fair. Mostly.",
+      "Coins out, friend. Look at these.",
+      "Super fair prices of doom!",
+      "Back again? I knew you'd miss me.",
+      "Step closer. Closer. Not that close.",
+      "For you? I make a special price."
+    ],
+    "greetRich": [
+      "Ooh, heavy pockets today...",
+      "I can hear your coins from here.",
+      "A rich one! Sit, sit.",
+      "Ja ja, the good customer is here.",
+      "So many coins... can I hold one?",
+      "My favourite person. Today, at least.",
+      "That purse looks heavy. Let me help.",
+      "Rich and handsome. Buy something."
+    ],
+    "greetBroke": [
+      "No coins? Then why are you here?",
+      "Window shopping? Hmph.",
+      "Come back when you jingle.",
+      "Nej nej, an empty purse is no friend of mine.",
+      "Your pockets echo, friend.",
+      "Looking is free. Barely.",
+      "Go run a vault. I'll wait. Greedily.",
+      "Broke? Oh noes. For you, not me."
+    ],
+    "greetAfterLoss": [
+      "Back for more? I like you.",
+      "The sparks were mean to you, ja?",
+      "Bad luck yesterday. Today is new luck.",
+      "Ouch, I heard about that drip. Sad.",
+      "Still standing! Good. Spend more.",
+      "The sparks owe you one. Maybe.",
+      "I saved you something nice. For coin.",
+      "Lost a bit? Win it back. That's how it works."
+    ],
+    "hover_hisWord": [
+      "My word is gold. Literally.",
+      "A Greedy always keeps his word.",
+      "No luck needed. Just coins.",
+      "Sure thing. Pricey thing, but sure.",
+      "I promise. And I never lie. Often.",
+      "One step up, no drama.",
+      "The safest coin you'll ever spend.",
+      "No spark, no fail. Just me."
+    ],
+    "hover_double": [
+      "Feeling lucky, are we?",
+      "Double or nothing. Mostly nothing.",
+      "Go on. I dare you.",
+      "Two up, or two down. Exciting, ja?",
+      "My favourite game. For me.",
+      "Brave little customer.",
+      "Big win, big fall. I love it.",
+      "Roll it, roll it!"
+    ],
+    "hover_luckyThree": [
+      "Fresh gear? Lucky you.",
+      "Three steps, zero luck.",
+      "Straight to three. Shiny!",
+      "New gear deserves a head start.",
+      "No sparks, no tears. Just three.",
+      "Lucky number three, ja?",
+      "Skip the boring part.",
+      "Untouched gear only. I'm picky."
+    ],
+    "hover_bribe": [
+      "The smiths owe me favours.",
+      "A coin here, a wink there...",
+      "I know a guy at the anvil.",
+      "Blacksmiths love coins. Like me.",
+      "They'll be gentle. I'll make sure.",
+      "A cleaner seal? Easy. For a price.",
+      "Nobody has to know about this.",
+      "Bribes stack, you know. Hint hint."
+    ],
+    "hover_legendaryWard": [
+      "Keep your shiny ones safe.",
+      "Nobody touches the gold. Nobody.",
+      "Legendaries are sacred, ja?",
+      "I'll tell the smiths to keep their hands off.",
+      "Safe as my coin vault.",
+      "Your best affix stays your best affix.",
+      "Shiny things deserve protection.",
+      "One seal, no Legendary lost."
+    ],
+    "hover_greaterWard": [
+      "Greaters are precious, no?",
+      "Wrapped in my best cloth.",
+      "Hands off, smiths. Hands off.",
+      "Keep the good stuff where it is.",
+      "A Greater lost is a Greater cried for.",
+      "I'll guard it like my own coins.",
+      "Safe and sound, for one seal.",
+      "Your Greaters, untouched."
+    ],
+    "hover_clean": [
+      "Regrets? I fix regrets.",
+      "Seal gone, nobody saw a thing.",
+      "Poof. Like it never happened.",
+      "Bad seal? My favourite kind of customer.",
+      "I know a guy who knows a guy.",
+      "Clean slate, clean slot.",
+      "That seal looks unhappy. Let me help.",
+      "Unseal, unsee, unpay. Wait, no, pay."
+    ],
+    "hover_restore": [
+      "Broken things are my business.",
+      "Bad day at the altar? I know a guy.",
+      "Bricked? Oh noes. Fixable.",
+      "I don't ask questions. I ask coins.",
+      "Good as new. Well, good as before.",
+      "The altar was rude to you, ja?",
+      "Back from the dead, for a price.",
+      "Everything is fixable with coin."
+    ],
+    "hover_push": [
+      "That card could do better.",
+      "A little push never hurt. Much.",
+      "Lazy card. Let's wake it up.",
+      "More greed, never less.",
+      "Up only. Like my prices.",
+      "Your deck will thank me.",
+      "That number looks too small.",
+      "A nudge in the greedy direction."
+    ],
+    "hover_squeeze": [
+      "Smaller is better, trust me.",
+      "Squeeze, squeeze...",
+      "Fit more on your crystal, ja?",
+      "Tiny catalysts, big plans.",
+      "I squeeze, you profit.",
+      "Everything shrinks with enough coin.",
+      "Make room, make room!",
+      "Less size, more stuff."
+    ],
+    "hover_makeSuper": [
+      "Super, or nothing!",
+      "A tiny chance at greatness.",
+      "Feeling super today?",
+      "Normal is boring. Super is shiny.",
+      "Roll for greatness!",
+      "Maybe super, maybe sad.",
+      "I like your odds. A little.",
+      "One spark of magic, ja?"
+    ],
+    "hover_reroll": [
+      "Roll the bones!",
+      "Could go up. Could go down. Fun!",
+      "New roll, new you.",
+      "Gambling on etchings? My kind of friend.",
+      "Shake it up!",
+      "Not happy with it? Roll again.",
+      "Luck is cheap here. Cheap-ish.",
+      "Up, down, who knows. I know. Kidding."
+    ],
+    "hover_polish": [
+      "Shiny, never worse. Pricey though.",
+      "Only up. Like my prices.",
+      "Polish, polish, shine.",
+      "No risk, all coin.",
+      "Safe gambling. The best kind.",
+      "It can only get better. Promise.",
+      "For the careful ones. With deep pockets.",
+      "Never worse. Always pricey."
+    ],
+    "hover_plainSpark": [
+      "The cheap stuff. Fine.",
+      "Boring, but honest. Mostly.",
+      "Classic spark. Good luck.",
+      "One coin pile, one prayer.",
+      "The old way. It works. Sometimes.",
+      "Spark it and see.",
+      "Cheap thrills, real falls.",
+      "Everybody starts here."
+    ],
+    "hover_rethink": [
+      "Not good enough for you?",
+      "I always have more. For coin.",
+      "Picky, picky.",
+      "Fine, I'll dig in the back.",
+      "Something else? It'll cost you.",
+      "My secret stash, for a fee.",
+      "New deals, new prices. Same me.",
+      "I have more. I always have more."
+    ],
+    "askFreshGear": [
+      "Something fresh. Never sparked.",
+      "Fresh gear only, friend.",
+      "Show me a clean piece.",
+      "No drip on it, ja?",
+      "Bring me something untouched.",
+      "Fresh meat. I mean, gear.",
+      "A brand new piece, please.",
+      "Zero sparks. I'll check."
+    ],
+    "askGear": [
+      "Fine, put the gear in here.",
+      "Show me the goods.",
+      "Let's see what you've got.",
+      "Gear on the counter, please.",
+      "Hand it over, gently.",
+      "Which piece? Show me.",
+      "Put it down, I won't steal it. Today.",
+      "Let me see that drip."
+    ],
+    "askUnsealed": [
+      "Which piece goes to the blacksmiths?",
+      "Hand it over, I'll talk to the smiths.",
+      "Unsealed gear, in here.",
+      "Show me the piece you want to seal.",
+      "The smiths need to see it first.",
+      "Put it down, I'll do the talking.",
+      "Something not sealed yet, ja?",
+      "Gear first, bribes after."
+    ],
+    "askSealed": [
+      "Show me the sealed piece then.",
+      "Which seal is the regret?",
+      "The sealed one, in here.",
+      "Let me see that ugly seal.",
+      "Hand over the regret.",
+      "Put the sealed gear down.",
+      "Show me what went wrong.",
+      "Sealed gear, on the counter."
+    ],
+    "askBricked": [
+      "Let me see the poor thing.",
+      "Bring me the broken one.",
+      "Bricked gear, in here.",
+      "Show me the altar's victim.",
+      "Put the sad piece down.",
+      "Let me look at the damage.",
+      "Where's the broken thing?",
+      "Hand it over, I'll be gentle."
+    ],
+    "askCard": [
+      "Fine, place a Greedy Card in here.",
+      "Which card is being lazy?",
+      "Greedy Card, on the counter.",
+      "Show me that card.",
+      "A greed card, please. Not a joke card.",
+      "Let me see its numbers.",
+      "Put the card down, I'll push it.",
+      "Which one needs a push?"
+    ],
+    "askCatalyst": [
+      "Fine, put a catalyst in here.",
+      "One catalyst. Just one.",
+      "Show me a chunky one.",
+      "A catalyst on the counter, please.",
+      "Let me squeeze that one.",
+      "One at a time, ja?",
+      "Put it down, gently.",
+      "Which catalyst is too fat?"
+    ],
+    "askSuperable": [
+      "A catalyst or an inscription, in here.",
+      "Show me something to make Super.",
+      "One to upgrade, please.",
+      "Put a normal one down.",
+      "Let me see that inscription.",
+      "Catalysts work too, you know.",
+      "One at a time, one roll.",
+      "In here, in here."
+    ],
+    "askEtching": [
+      "Fine, place an etching in here.",
+      "Which etching? A found one.",
+      "A found etching, please.",
+      "Show me the etching you dug up.",
+      "Put it down, let me look.",
+      "Not one from the table, ja?",
+      "Loose etchings only, friend.",
+      "Let me see that roll."
+    ],
+    "placedHigh": [
+      "Ooh... careful now, that one's precious.",
+      "Now THAT is drip.",
+      "Look at it shine. Wow.",
+      "That's a lot of drip. A lot of coin too.",
+      "Precious, precious.",
+      "I'm sweating just looking at it.",
+      "Handle with care. Very expensive care.",
+      "Big drip, big deals."
+    ],
+    "placedLow": [
+      "Fresh meat. I mean, gear.",
+      "No drip at all? Sad.",
+      "A blank page. Let's paint it gold.",
+      "Plain little thing. For now.",
+      "Every legend starts at zero.",
+      "Not shiny yet. Give it time.",
+      "Ooh, a clean one.",
+      "Zero drip. All potential."
+    ],
+    "placedGear": [
+      "Ooh, let me see...",
+      "Nice piece. Nice.",
+      "Ja, this I can work with.",
+      "Good choice, good choice.",
+      "Hmm, I like it.",
+      "Not bad. Not bad at all.",
+      "This will do nicely.",
+      "Ah, a classic."
+    ],
+    "placedEtching": [
+      "Ahh, a found one. Lovely.",
+      "Ooh, shiny little thing.",
+      "Fresh from the vault, ja?",
+      "Let me see that roll...",
+      "A fine find.",
+      "This one has potential.",
+      "Dug it up yourself? Good.",
+      "Pretty. Could be prettier."
+    ],
+    "placedOther": [
+      "Ja ja, this works.",
+      "Perfect, perfect.",
+      "Good, good.",
+      "That's the one.",
+      "Yes, this is what I wanted.",
+      "Right on the counter.",
+      "Just what I asked for.",
+      "Lovely."
+    ],
+    "sparkWin": [
+      "Someone is lucky...",
+      "Up it goes!",
+      "Ooh, look at it glow.",
+      "Grats, grats!",
+      "The spark likes you today.",
+      "Higher and higher!",
+      "Again? Again!",
+      "Shiny! Lucky! Pay more!"
+    ],
+    "sparkTier": [
+      "Omega luck... Grats",
+      "Look at that drip!",
+      "Now you're dripping, friend.",
+      "A new look! Fancy!",
+      "Wow. Just wow.",
+      "That's a whole new shine.",
+      "I'm jealous. Very jealous.",
+      "Grats of doom!"
+    ],
+    "sparkFail": [
+      "Oh noes... well, again?",
+      "Ouch. The spark said no.",
+      "Happens. Again?",
+      "Down it goes. Sad.",
+      "The spark is grumpy today.",
+      "Oops. Try again?",
+      "Not this time, friend.",
+      "That's gambling, ja?"
+    ],
+    "sparkFailStreak": [
+      "The sparks hate you today.",
+      "Okay, that's just sad.",
+      "Maybe a deal, hm?",
+      "Ouch, ouch, ouch.",
+      "I almost feel bad. Almost.",
+      "Have you tried my Word instead?",
+      "Unlucky streak. My Word never fails, you know.",
+      "The sparks need a break. You don't."
+    ],
+    "wordKept": [
+      "A Greedy always keeps his word.",
+      "As promised. Grats.",
+      "Told you. No luck needed.",
+      "Sure as gold.",
+      "My word, delivered.",
+      "Up one, as agreed.",
+      "Pleasure doing honest business. For once.",
+      "There. Easy money. For me."
+    ],
+    "doubleWin": [
+      "Double! Someone is lucky...",
+      "Two up! I'm sweating.",
+      "You won?! Ugh. Grats.",
+      "Double the drip!",
+      "Lucky, lucky, lucky.",
+      "Okay, that was impressive.",
+      "Two steps up. Show-off.",
+      "The house... lost? Again?"
+    ],
+    "luckyThree": [
+      "Three! As promised.",
+      "Fresh to +3. Easy.",
+      "Lucky three, delivered.",
+      "Look at it go!",
+      "Head start, done.",
+      "Three steps, no sweat. For you.",
+      "That's a good start, friend.",
+      "Shiny already. Grats."
+    ],
+    "sparkHigh": [
+      "Woah... that is a LOT of drip.",
+      "My coins... my beautiful coins.",
+      "Okay, now I'm scared of you.",
+      "That's... very high. Grats of doom!",
+      "Nobody gets that high. Nobody!",
+      "I need to sit down.",
+      "The whole vault can see that glow.",
+      "You're making me poor!"
+    ],
+    "etchingJackpot": [
+      "Woah... that is lucky!",
+      "Hey! That roll was mine!",
+      "Okay, that one hurt my wallet.",
+      "Lucky, lucky, LUCKY.",
+      "The bones love you today.",
+      "That's almost perfect. Ugh.",
+      "Who taught you to roll like that?",
+      "Grats... I guess."
+    ],
+    "doubleFail": [
+      "Nothing... ouch. Again?",
+      "Two down. I did say nothing.",
+      "Oh noes. Double noes.",
+      "The house wins. As usual.",
+      "That's the 'nothing' part.",
+      "Big fall. Big sad.",
+      "I warned you. Kind of.",
+      "Double or nothing. You got nothing."
+    ],
+    "blessed": [
+      "The smiths owe me one.",
+      "Done. They'll be gentle.",
+      "A word with the blacksmiths, done.",
+      "They took the coins. Good sign.",
+      "Your seal will be kinder now.",
+      "Bribed and ready.",
+      "The anvil will behave.",
+      "Our little secret."
+    ],
+    "cleaned": [
+      "Clean as new. Our secret.",
+      "Seal gone. Poof.",
+      "Nobody saw a thing.",
+      "Fresh start, friend.",
+      "Clean slot, clean conscience.",
+      "Like it never happened.",
+      "The smiths never knew.",
+      "All gone. Pay me, forget me."
+    ],
+    "restored": [
+      "Good as new. Our secret.",
+      "Fixed. Don't tell the altar.",
+      "Workable again!",
+      "Back to life, ja?",
+      "The guy came through.",
+      "No more brick. Just gear.",
+      "Restored. You owe me. You paid me. Even.",
+      "Like new. Almost."
+    ],
+    "pushed": [
+      "Pushed! Grats.",
+      "Better card, happy deck.",
+      "Up it went.",
+      "More greed, as promised.",
+      "That card works harder now.",
+      "Nice little bump.",
+      "Never worse, like I said.",
+      "Greedier and greedier."
+    ],
+    "squeezed": [
+      "Squeezed. Tight fit, eh?",
+      "Smaller! Better!",
+      "There, more room for you.",
+      "Squish.",
+      "Compact and pretty.",
+      "Your crystal will love this.",
+      "Tiny but mighty.",
+      "All squeezed, all done."
+    ],
+    "squeezedTiny": [
+      "Size one! Tiny and perfect.",
+      "Can't get smaller than that.",
+      "Smallest catalyst in the world.",
+      "One! Your crystal is in love.",
+      "That's as tiny as it gets.",
+      "Perfectly squished.",
+      "All the way down. Grats!",
+      "Tiny. Mighty. Expensive."
+    ],
+    "squeezeFail": [
+      "It didn't budge. Again?",
+      "Too stubborn today.",
+      "Hmm. Squeeze harder next time.",
+      "Nope, same size.",
+      "The catalyst said no.",
+      "Thick little thing, ja?",
+      "Coins gone, size stays. Sad.",
+      "One more try?"
+    ],
+    "superWin": [
+      "Super! Grats.",
+      "SUPER! I'm good at this.",
+      "Look at that shine!",
+      "Super-duper!",
+      "Lucky, lucky!",
+      "Great success!",
+      "I'm a genius. And you're lucky.",
+      "Super, as promised. Kind of."
+    ],
+    "superFail": [
+      "Oh noes... still normal.",
+      "Not today. Normal stays normal.",
+      "No super. Sad face.",
+      "The magic said no.",
+      "Normal is fine too. Right?",
+      "Better luck next time.",
+      "Coins gone, catalysts boring.",
+      "Almost super. Not quite."
+    ],
+    "rerollUp": [
+      "Up it went!",
+      "Better! The table will remember, once it's on gear.",
+      "Ooh, a better roll.",
+      "Lucky reroll!",
+      "Higher! Nice.",
+      "That's an upgrade.",
+      "Shinier numbers!",
+      "The bones were kind."
+    ],
+    "rerollDown": [
+      "Down... gambling, ja?",
+      "Oops. Again?",
+      "That's the risk, friend.",
+      "Worse. Oh noes.",
+      "The bones were mean.",
+      "Down a bit. Roll again?",
+      "Not every roll is a winner.",
+      "Hmm. Polish next time?"
+    ],
+    "polished": [
+      "Shiny. Never worse.",
+      "Polished. Pricey, but shiny.",
+      "Better or the same. As promised.",
+      "Polish complete.",
+      "Safe and shiny.",
+      "A careful upgrade.",
+      "Ooh, it sparkles.",
+      "Worth every coin. Mostly."
+    ],
+    "refused": [
+      "Nej, not that one.",
+      "That's not what I asked for.",
+      "Nope. Try again.",
+      "Wrong thing, friend.",
+      "Nej nej nej.",
+      "I can't use that.",
+      "Not for this deal.",
+      "Show me the right thing."
+    ],
+    "broke": [
+      "Haha, out of coin!",
+      "Your purse is crying.",
+      "Erhm, coins first.",
+      "No coin, no deal.",
+      "That's not enough, friend.",
+      "Run a vault, come back rich.",
+      "I don't do credit.",
+      "Your pockets say no."
+    ],
+    "locked": [
+      "Not yet. Climb higher first.",
+      "Too early, friend. Tier up.",
+      "That's for greedier players.",
+      "Come back at a higher greed tier.",
+      "Nej, you're not ready.",
+      "Patience, little one.",
+      "Earn it first.",
+      "Higher tier, then we talk."
+    ],
+    "rethought": [
+      "Hmm... how about these then?",
+      "Fine, fine. New stuff.",
+      "Okay, okay, look at these.",
+      "From the back room, just for you.",
+      "Better? I think better.",
+      "New deals, fresh from my pocket.",
+      "Picky customer gets new deals.",
+      "These are my secret ones."
+    ],
+    "soldOut": [
+      "Sold out, friend. More for a bit of coin?",
+      "That's all my good stuff.",
+      "Empty shelves. Rethink?",
+      "You bought everything! Greedy.",
+      "Nothing left. Pay me to look again.",
+      "Cleaned me out.",
+      "All gone. A bit of coin brings more.",
+      "I need to restock. For a fee."
+    ],
+    "backNoBuy": [
+      "Changed your mind? Pfft.",
+      "Fine. Look around.",
+      "Indecisive, ja?",
+      "Something else then?",
+      "No deal? No problem. For now.",
+      "Take your time. Not too much.",
+      "Window shopping again.",
+      "Okay, okay. Pick another."
+    ],
+    "idle": [
+      "Hello? Coins?",
+      "I don't have all day. I do, actually.",
+      "Tick tock, coins rot.",
+      "Hmm hm hmm...",
+      "Thinking is free. For now.",
+      "You're staring. Buy something.",
+      "Still there? Good.",
+      "Counting your coins? I'm counting mine."
+    ],
+    "reset": [
+      "Fine, fine. Fresh prices.",
+      "Rethinks are cheap again. Don't tell anyone.",
+      "My prices reset. Lucky you.",
+      "You took my reset pillar? Clever.",
+      "Back to the start, ja?",
+      "Fresh prices, same old me.",
+      "Reset done. Now spend.",
+      "The pillar was kind to you."
+    ],
+    "tierUp": [
+      "Tier up! Richer, I hope?",
+      "A new greed tier! Grats.",
+      "Higher tier, cheaper rethinks.",
+      "Look who's climbing!",
+      "Greedier and greedier. I'm proud.",
+      "New tier, fresh prices.",
+      "Grats! Now spend those coins.",
+      "You beat your tier! I reset my prices."
+    ]
+  },
+  "pools": {
+    "greed_trinkets": [
+      {
+        "weight": 10,
+        "minGreedTier": 6,
+        "maxGreedTier": -1,
+        "itemStack": {
+          "item": "the_vault:greed_trinket"
+        }
+      }
+    ],
+    "catalyst_t1": [
+      {
+        "type": "catalyst",
+        "weight": 10,
+        "minGreedTier": 0,
+        "maxGreedTier": -1,
+        "catalyst": {
+          "size": {
+            "type": "constant",
+            "count": 10
+          },
+          "modifierPool": "cascade_modifiers",
+          "minModifiers": 1,
+          "maxModifiers": 1,
+          "isSuper": true
+        }
+      }
+    ],
+    "catalyst_t2": [
+      {
+        "type": "catalyst",
+        "weight": 10,
+        "minGreedTier": 5,
+        "maxGreedTier": -1,
+        "catalyst": {
+          "size": {
+            "type": "constant",
+            "count": 12
+          },
+          "modifierPool": "good_modifiers",
+          "minModifiers": 1,
+          "maxModifiers": 2,
+          "isSuper": true
+        }
+      }
+    ],
+    "catalyst_t3": [
+      {
+        "type": "catalyst",
+        "weight": 10,
+        "minGreedTier": 10,
+        "maxGreedTier": -1,
+        "catalyst": {
+          "size": {
+            "type": "constant",
+            "count": 16
+          },
+          "modifierPool": "treasure_modifiers",
+          "minModifiers": 1,
+          "maxModifiers": 2,
+          "isSuper": true
+        }
+      }
+    ],
+    "random_crystals": [
+      {
+        "type": "random_crystal",
+        "weight": 50,
+        "minGreedTier": 0,
+        "maxGreedTier": -1,
+        "crystal": {
+          "modifierPool": "normal_modifiers",
+          "minModifiers": 0,
+          "maxModifiers": 8,
+          "modifierPoolTwo": "treasure_modifiers",
+          "minModifiersTwo": 0,
+          "maxModifiersTwo": 1,
+          "modifierPoolThree": "temporal_modifiers",
+          "minModifiersThree": 0,
+          "maxModifiersThree": 1
+        }
+      }
+    ],
+    "greed_booster_packs": [
+      {
+        "weight": 10,
+        "minGreedTier": 0,
+        "maxGreedTier": -1,
+        "itemStack": {
+          "item": "the_vault:booster_pack",
+          "nbt": "{id:\"the_vault:greed_pack\"}"
+        }
+      },
+      {
+        "weight": 6,
+        "minGreedTier": 6,
+        "maxGreedTier": -1,
+        "itemStack": {
+          "item": "the_vault:booster_pack",
+          "nbt": "{id:\"the_vault:mega_greed_pack\"}"
+        }
+      }
+    ],
+    "companion_super_relics": [],
+    "modified_super_inscriptions": [],
+    "super_inscriptions": [
+      {
+        "type": "inscription",
+        "weight": 32,
+        "minGreedTier": 0,
+        "maxGreedTier": -1,
+        "inscription": {
+          "rooms": [
+            {
+              "roomType": "COMMON",
+              "count": 1,
+              "color": 16777215
+            }
+          ],
+          "minTime": 1200,
+          "maxTime": 3600,
+          "isSuper": true,
+          "color": 16777215
+        }
+      },
+      {
+        "type": "inscription",
+        "weight": 8,
+        "minGreedTier": 0,
+        "maxGreedTier": -1,
+        "inscription": {
+          "rooms": [
+            {
+              "roomType": "OMEGA",
+              "count": 1,
+              "color": 7012096
+            }
+          ],
+          "minTime": 200,
+          "maxTime": 800,
+          "isSuper": true,
+          "color": 7012096
+        }
+      },
+      {
+        "type": "inscription",
+        "weight": 4,
+        "minGreedTier": 3,
+        "maxGreedTier": -1,
+        "inscription": {
+          "rooms": [
+            {
+              "roomType": "OMEGA",
+              "count": 1,
+              "color": 7012096
+            }
+          ],
+          "minTime": 1200,
+          "maxTime": 2400,
+          "isSuper": true,
+          "color": 7012096
+        }
+      }
+    ],
+    "greed_companion_relics": [
+      {
+        "weight": 10,
+        "minGreedTier": 0,
+        "maxGreedTier": -1,
+        "itemStack": {
+          "item": "the_vault:companion_relic",
+          "nbt": "{pool:\"the_vault:greed_coins\"}"
+        }
+      },
+      {
+        "weight": 10,
+        "minGreedTier": 0,
+        "maxGreedTier": -1,
+        "itemStack": {
+          "item": "the_vault:companion_relic",
+          "nbt": "{pool:\"the_vault:greed_wooden\"}"
+        }
+      },
+      {
+        "weight": 10,
+        "minGreedTier": 0,
+        "maxGreedTier": -1,
+        "itemStack": {
+          "item": "the_vault:companion_relic",
+          "nbt": "{pool:\"the_vault:greed_ornate\"}"
+        }
+      },
+      {
+        "weight": 10,
+        "minGreedTier": 0,
+        "maxGreedTier": -1,
+        "itemStack": {
+          "item": "the_vault:companion_relic",
+          "nbt": "{pool:\"the_vault:greed_gilded\"}"
+        }
+      },
+      {
+        "weight": 10,
+        "minGreedTier": 0,
+        "maxGreedTier": -1,
+        "itemStack": {
+          "item": "the_vault:companion_relic",
+          "nbt": "{pool:\"the_vault:greed_living\"}"
+        }
+      },
+      {
+        "weight": 10,
+        "minGreedTier": 0,
+        "maxGreedTier": -1,
+        "itemStack": {
+          "item": "the_vault:companion_relic",
+          "nbt": "{pool:\"the_vault:greed_plentiful\"}"
+        }
+      }
+    ],
+    "crate_supplies": [
+      {
+        "type": "catalyst",
+        "weight": 40,
+        "minGreedTier": 0,
+        "maxGreedTier": -1,
+        "catalyst": {
+          "size": {
+            "type": "constant",
+            "count": 10
+          },
+          "modifierPool": "cascade_modifiers",
+          "minModifiers": 1,
+          "maxModifiers": 1,
+          "isSuper": true
+        }
+      },
+      {
+        "type": "inscription",
+        "weight": 30,
+        "minGreedTier": 0,
+        "maxGreedTier": -1,
+        "inscription": {
+          "rooms": [
+            {
+              "roomType": "COMMON",
+              "count": 1,
+              "color": 16777215
+            }
+          ],
+          "minTime": 1200,
+          "maxTime": 3600,
+          "isSuper": true,
+          "color": 16777215
+        }
+      },
+      {
+        "type": "inscription",
+        "weight": 18,
+        "minGreedTier": 0,
+        "maxGreedTier": -1,
+        "inscription": {
+          "rooms": [
+            {
+              "roomType": "CHALLENGE",
+              "count": 1,
+              "color": 16711935
+            }
+          ],
+          "minTime": 600,
+          "maxTime": 1800,
+          "isSuper": true,
+          "color": 16711935
+        }
+      },
+      {
+        "type": "inscription",
+        "weight": 12,
+        "minGreedTier": 0,
+        "maxGreedTier": -1,
+        "inscription": {
+          "rooms": [
+            {
+              "roomType": "OMEGA",
+              "count": 1,
+              "color": 7012096
+            }
+          ],
+          "minTime": 200,
+          "maxTime": 800,
+          "isSuper": true,
+          "color": 7012096
+        }
+      }
+    ]
+  },
+  "roomPoolsByType": {
+    "CHALLENGE": [
+      {
+        "pool": "the_vault:vault/rooms/challenge/crystal_caves",
+        "weight": 10,
+        "model": 5
+      },
+      {
+        "pool": "the_vault:vault/rooms/challenge/dragon",
+        "weight": 10,
+        "model": 7
+      },
+      {
+        "pool": "the_vault:vault/rooms/challenge/factory",
+        "weight": 10,
+        "model": 8
+      },
+      {
+        "pool": "the_vault:vault/rooms/challenge/laboratory",
+        "weight": 10,
+        "model": 20
+      },
+      {
+        "pool": "the_vault:vault/rooms/challenge/village",
+        "weight": 10,
+        "model": 13
+      },
+      {
+        "pool": "the_vault:vault/rooms/challenge/wildwest",
+        "weight": 10,
+        "model": 0
+      },
+      {
+        "pool": "the_vault:vault/rooms/challenge/x-mark",
+        "weight": 10,
+        "model": 15
+      },
+      {
+        "pool": "the_vault:vault/rooms/challenge/memory",
+        "weight": 10,
+        "model": 23
+      }
+    ],
+    "OMEGA": [
+      {
+        "pool": "the_vault:vault/rooms/omega/digsite2",
+        "weight": 1,
+        "model": 6
+      },
+      {
+        "pool": "the_vault:vault/rooms/omega/painting",
+        "weight": 10,
+        "model": 10
+      },
+      {
+        "pool": "the_vault:vault/rooms/omega/mine",
+        "weight": 4,
+        "model": 9
+      },
+      {
+        "pool": "the_vault:vault/rooms/omega/blacksmith",
+        "weight": 10,
+        "model": 1
+      },
+      {
+        "pool": "the_vault:vault/rooms/omega/pixel",
+        "weight": 10,
+        "model": 21
+      },
+      {
+        "pool": "the_vault:vault/rooms/omega/mush_room",
+        "weight": 10,
+        "model": 2
+      },
+      {
+        "pool": "the_vault:vault/rooms/omega/library",
+        "weight": 10,
+        "model": 3
+      },
+      {
+        "pool": "the_vault:vault/rooms/omega/cove",
+        "weight": 10,
+        "model": 4
+      },
+      {
+        "pool": "the_vault:vault/rooms/omega/warehouse",
+        "weight": 2,
+        "model": 24
+      }
+    ]
+  },
+  "modifierPools": {
+    "normal_modifiers": [
+      {
+        "modifier": "the_vault:wooden_cascade",
+        "weight": 10
+      },
+      {
+        "modifier": "the_vault:gilded_cascade",
+        "weight": 8
+      },
+      {
+        "modifier": "the_vault:living_cascade",
+        "weight": 8
+      },
+      {
+        "modifier": "the_vault:ornate_cascade",
+        "weight": 8
+      },
+      {
+        "modifier": "the_vault:coin_cascade",
+        "weight": 8
+      },
+      {
+        "modifier": "the_vault:plentiful",
+        "weight": 8
+      },
+      {
+        "modifier": "the_vault:more_mobs_cata",
+        "weight": 8
+      },
+      {
+        "modifier": "the_vault:gilded",
+        "weight": 3
+      },
+      {
+        "modifier": "the_vault:living",
+        "weight": 3
+      },
+      {
+        "modifier": "the_vault:ornate",
+        "weight": 3
+      },
+      {
+        "modifier": "the_vault:coin_pile",
+        "weight": 3
+      },
+      {
+        "modifier": "the_vault:wooden_bonus",
+        "weight": 4
+      }
+    ],
+    "cascade_modifiers": [
+      {
+        "modifier": "the_vault:wooden_cascade",
+        "weight": 10
+      },
+      {
+        "modifier": "the_vault:gilded_cascade",
+        "weight": 8
+      },
+      {
+        "modifier": "the_vault:living_cascade",
+        "weight": 8
+      },
+      {
+        "modifier": "the_vault:ornate_cascade",
+        "weight": 8
+      },
+      {
+        "modifier": "the_vault:coin_cascade",
+        "weight": 8
+      },
+      {
+        "modifier": "the_vault:plentiful",
+        "weight": 8
+      },
+      {
+        "modifier": "the_vault:more_mobs_cata",
+        "weight": 8
+      }
+    ],
+    "good_modifiers": [
+      {
+        "modifier": "the_vault:gilded",
+        "weight": 6
+      },
+      {
+        "modifier": "the_vault:living",
+        "weight": 6
+      },
+      {
+        "modifier": "the_vault:ornate",
+        "weight": 6
+      },
+      {
+        "modifier": "the_vault:coin_pile",
+        "weight": 6
+      },
+      {
+        "modifier": "the_vault:wooden_bonus",
+        "weight": 6
+      }
+    ],
+    "treasure_modifiers": [
+      {
+        "modifier": "the_vault:hoard",
+        "weight": 3
+      },
+      {
+        "modifier": "the_vault:treasure",
+        "weight": 3
+      },
+      {
+        "modifier": "the_vault:dungeon_doors",
+        "weight": 3
+      },
+      {
+        "modifier": "the_vault:vendoor_doors",
+        "weight": 3
+      }
+    ],
+    "temporal_modifiers": [
+      {
+        "modifier": "the_vault:overpower",
+        "weight": 50
+      },
+      {
+        "modifier": "the_vault:champion_domain",
+        "weight": 50
+      },
+      {
+        "modifier": "the_vault:loot_goblin",
+        "weight": 50
+      },
+      {
+        "modifier": "the_vault:door_hunter",
+        "weight": 50
+      },
+      {
+        "modifier": "the_vault:ultimate_regeneration",
+        "weight": 50
+      },
+      {
+        "modifier": "the_vault:kill_nuke",
+        "weight": 50
+      },
+      {
+        "modifier": "the_vault:kill_charm",
+        "weight": 50
+      },
+      {
+        "modifier": "the_vault:kill_hunter",
+        "weight": 50
+      },
+      {
+        "modifier": "the_vault:kill_totem",
+        "weight": 50
+      },
+      {
+        "modifier": "the_vault:bronze_nuke",
+        "weight": 50
+      },
+      {
+        "modifier": "the_vault:glued_mobs",
+        "weight": 50
+      },
+      {
+        "modifier": "the_vault:rock_solid",
+        "weight": 50
+      },
+      {
+        "modifier": "the_vault:pylon_hunter",
+        "weight": 50
+      },
+      {
+        "modifier": "the_vault:soul_fest",
+        "weight": 50
+      },
+      {
+        "modifier": "the_vault:daycare",
+        "weight": 50
+      },
+      {
+        "modifier": "the_vault:lunar",
+        "weight": 50
+      }
+    ]
+  }
+}
