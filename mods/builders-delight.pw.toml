@@ -3,6 +3,6 @@ filename = "BuildersDelight-1.18.2-v.1.0.jar"
 side = "both"
 
 [download]
-url = "https://www.curseforge.com/minecraft/mc-mods/builders-delight-forge/download/3857874"
+url = "https://github.com/Rafa3339/VH-Distribution/releases/download/BSI_VH_Mods/BuildersDelight-1.18.2-v.1.0.jar"
 hash-format = "sha256"
 hash = "33F6147C4E1351A563B634FFBDA61F9AF8187A5B91073787625FCF24D14FB9D1"

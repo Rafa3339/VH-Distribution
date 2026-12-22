@@ -3,6 +3,6 @@ filename = "neoncraft2-2.2.jar"
 side = "both"
 
 [download]
-url = "https://www.curseforge.com/minecraft/mc-mods/neon-craft-ultimate/download/3726051"
+url = "https://github.com/Rafa3339/VH-Distribution/releases/download/BSI_VH_Mods/neoncraft2-2.2.jar"
 hash-format = "sha256"
 hash = "B6F6B55DBE21FC28CC2E8A8B07D48BA3C14738180EBF3A8468B538B51071529E"
