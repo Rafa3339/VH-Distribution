@@ -1,12 +1,12 @@
-name = "Teste Vault Hunters Third Edition - Remastered"
-author = "Iskall85Team"
+name = "BSI Vault Hunters"
+author = "Rafael"
 version = "4.0.1.1"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "3a585c5497322d3b7d22e54718caf4d4c9e3f8ba36cc35a340d753d5887d9c6a"
+hash = "2efcd185fdc88f5c1b76167438f4f1d14296ac21e8eb1678847e79af05ba94e1"
 
 [versions]
 forge = "40.3.11"

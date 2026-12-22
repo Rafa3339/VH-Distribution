@@ -14141,6 +14141,11 @@ hash = "1131a714354b210c29e78b517d78efc703cc851ebd3493e590172fd5b1867002"
 metafile = true
 
 [[files]]
+file = "mods/builders-delight.pw.toml"
+hash = "315a9b66d5a1ba9d2e9b6c18cd861df876c7ebb2cfa022449ec8749445573a8f"
+metafile = true
+
+[[files]]
 file = "mods/building-gadgets.pw.toml"
 hash = "29f7a1cfbc20432885d12c36245b503103857c068b27865d804cbd06d9b386f9"
 metafile = true
@@ -14573,6 +14578,11 @@ metafile = true
 [[files]]
 file = "mods/natures-compass.pw.toml"
 hash = "e3b607348fc4084c8aece8cccaa3c58af8d12e518c305bdbe044eabc2bb0b472"
+metafile = true
+
+[[files]]
+file = "mods/neon-craft.pw.toml"
+hash = "a6e1aebb170d528107d5f182e2e56215e13248f6033c4c6a87ad798b2d16dfd1"
 metafile = true
 
 [[files]]
