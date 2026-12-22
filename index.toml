@@ -5,6 +5,14 @@ file = ".nojekyll"
 hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
+file = "assets/mods/BuildersDelight-1.18.2-v.1.0.jar"
+hash = "33f6147c4e1351a563b634ffbda61f9af8187a5b91073787625fcf24d14fb9d1"
+
+[[files]]
+file = "assets/mods/neoncraft2-2.2.jar"
+hash = "b6f6b55dbe21fc28cc2e8a8b07d48ba3c14738180ebf3a8468b538b51071529e"
+
+[[files]]
 file = "config/ChunkyMcChunkFace-common.toml"
 hash = "3a453d16e5d2c6150a87b979a0871889226aa7217588fc494ab39f5e4ef29bb5"
 
@@ -14142,7 +14150,7 @@ metafile = true
 
 [[files]]
 file = "mods/builders-delight.pw.toml"
-hash = "315a9b66d5a1ba9d2e9b6c18cd861df876c7ebb2cfa022449ec8749445573a8f"
+hash = "b955ac5ddd082c30b357b5ad49844ad8930cf42e23ccdaf1d2baa9bf02333911"
 metafile = true
 
 [[files]]
@@ -14582,7 +14590,7 @@ metafile = true
 
 [[files]]
 file = "mods/neon-craft.pw.toml"
-hash = "a6e1aebb170d528107d5f182e2e56215e13248f6033c4c6a87ad798b2d16dfd1"
+hash = "c820153879e1ae3f8abfef4b20bd31c862cba32774fe7241e36d37156d26d596"
 metafile = true
 
 [[files]]
