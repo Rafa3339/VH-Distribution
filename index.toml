@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = ".nojekyll"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+[[files]]
 file = "config/ChunkyMcChunkFace-common.toml"
 hash = "41627432f0e10f723739019e20aeed2d3c09c77ef7fdd6b4e47c1772ab802412"
 
@@ -14043,7 +14047,7 @@ metafile = true
 
 [[files]]
 file = "mods/builders-delight-forge.pw.toml"
-hash = "514f42f10ec0ca169cc4a600470959357427c4d37bbd7f5422c7b2ba70f8f175"
+hash = "93266c152b13e2b2654f60cc3a133acbdd8f79e4626c1bae65f597dba47243fd"
 metafile = true
 
 [[files]]
@@ -14478,7 +14482,7 @@ metafile = true
 
 [[files]]
 file = "mods/neon-craft-ultimate.pw.toml"
-hash = "fc031f56e24dd3d4c1a2dfa3613d9b40ebd5e5f01bb3eb64585626542898bc1d"
+hash = "8aac2d0cf687816961fb4f281ac96121f389e1c8999f6bf3b12bd93f8c8fa910"
 metafile = true
 
 [[files]]
@@ -15043,6 +15047,10 @@ hash = "b416e4dd3d34d07a54b903beb1e49db0b42d9eedc811eeca48bfa09cdbc21e7b"
 [[files]]
 file = "scripts/simple_lights.zs"
 hash = "1f1795589bf94b760d1626cf8889e71c14454add0984de9cac7645677659bd7b"
+
+[[files]]
+file = "server.json"
+hash = "772f21a3e937aa73bc8ba1efe80ed7d1c58f36601120c64d667966aa752cef90"
 
 [[files]]
 file = "shaderpacks/ComplementaryiskallShaders.zip"

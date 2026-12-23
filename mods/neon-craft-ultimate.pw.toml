@@ -3,11 +3,6 @@ filename = "neoncraft2-2.2.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "0b1dd4b39a78ed58f1ccb21bd30e572d0f19ea9b"
-mode = "metadata:curseforge"
-
-[update]
-[update.curseforge]
-file-id = 3726051
-project-id = 566953
+url = "https://github.com/Rafa3339/VH-Distribution/releases/download/BSI_VH_Mods/neoncraft2-2.2.jar"
+hash-format = "sha256"
+hash = "B6F6B55DBE21FC28CC2E8A8B07D48BA3C14738180EBF3A8468B538B51071529E"
