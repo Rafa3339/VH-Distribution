@@ -1631,7 +1631,6 @@ JEI.hideIngredient(<item:the_vault:unknown_egg>);
 JEI.hideIngredient(<item:the_vault:abyssal_ichor>);
 JEI.hideIngredient(<item:the_vault:acceleration_chip>);
 JEI.hideIngredient(<item:the_vault:cluster_netherite>);
-JEI.hideIngredient(<item:the_vault:crystal_seal_raid>);
 JEI.hideIngredient(<item:the_vault:crystal_seal_architect>);
 JEI.hideIngredient(<item:the_vault:sublime_vault_elixir>);
 JEI.hideIngredient(<item:the_vault:sublime_vault_substance>);

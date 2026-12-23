@@ -1,13 +1,13 @@
 name = "Vault Filters"
-filename = "vaultfilters-1.33.1.jar"
+filename = "vaultfilters-1.35.0.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "cde5edf60b99d71987f785d891cfbed776485efb"
+hash = "4691d6b1aeac6df9fdb5d9ae0192f37ed9857a6e"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8462924
+file-id = 9871778
 project-id = 952507

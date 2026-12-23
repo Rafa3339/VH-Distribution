@@ -226,13 +226,14 @@ craftingTable.addShaped("fluid_laser_base", <item:industrialforegoing:fluid_lase
 <recipetype:industrialforegoing:dissolution_chamber>.addRecipe(
     "range_addon_2",
     [
-        <item:the_vault:chromatic_iron_ingot> * 2,
-        <item:the_vault:chromatic_iron_ingot> * 2,
+        <item:the_vault:chromatic_iron_ingot>,
+        <item:the_vault:chromatic_iron_ingot>,
         <item:minecraft:redstone_block>,
         <item:minecraft:redstone_block>,
-        <item:the_vault:vault_essence> * 3,
-        <item:the_vault:vault_essence> * 3,
-        <item:the_vault:vault_essence> * 3
+        <item:the_vault:vault_essence>,
+        <item:the_vault:vault_essence>,
+        <item:the_vault:vault_essence>,
+        <item:industrialforegoing:range_addon0>
     ],
     <fluid:minecraft:water> * 1500,
     300,
@@ -243,13 +244,14 @@ craftingTable.addShaped("fluid_laser_base", <item:industrialforegoing:fluid_lase
 <recipetype:industrialforegoing:dissolution_chamber>.addRecipe(
     "range_addon_3",
     [
-        <item:the_vault:chromatic_iron_ingot> * 3,
-        <item:the_vault:chromatic_iron_ingot> * 3,
+        <item:the_vault:chromatic_iron_ingot>,
+        <item:the_vault:chromatic_iron_ingot>,
         <item:minecraft:redstone_block>,
         <item:minecraft:gold_block>,
         <item:the_vault:vault_diamond>,
         <item:the_vault:vault_diamond>,
-        <item:the_vault:vault_diamond>
+        <item:the_vault:vault_diamond>,
+        <item:industrialforegoing:range_addon1>
     ],
     <fluid:industrialforegoing:latex> * 2000,
     400,
@@ -260,13 +262,14 @@ craftingTable.addShaped("fluid_laser_base", <item:industrialforegoing:fluid_lase
 <recipetype:industrialforegoing:dissolution_chamber>.addRecipe(
     "range_addon_4",
     [
-        <item:the_vault:chromatic_iron_ingot> * 4,
-        <item:the_vault:chromatic_iron_ingot> * 4,
+        <item:the_vault:chromatic_iron_ingot>,
+        <item:the_vault:chromatic_iron_ingot>,
         <item:minecraft:diamond_block>,
         <item:minecraft:diamond_block>,
-        <item:the_vault:vault_diamond> * 2,
-        <item:the_vault:vault_diamond> * 2,
-        <item:the_vault:vault_diamond> * 2
+        <item:the_vault:vault_diamond>,
+        <item:the_vault:vault_diamond>,
+        <item:the_vault:vault_diamond>,
+        <item:industrialforegoing:range_addon2>
     ],
     <fluid:industrialforegoing:latex> * 3000,
     600,
@@ -294,13 +297,14 @@ craftingTable.addShaped("fluid_laser_base", <item:industrialforegoing:fluid_lase
 <recipetype:industrialforegoing:dissolution_chamber>.addRecipe(
     "range_addon_6",
     [
-        <item:the_vault:perfect_larimar> * 2,
-        <item:the_vault:perfect_larimar> * 2,
-        <item:the_vault:chromatic_steel_ingot> * 2,
-        <item:the_vault:chromatic_steel_ingot> * 2,
-        <item:the_vault:vault_diamond_block> * 2,
-        <item:the_vault:vault_diamond_block> * 2,
-        <item:the_vault:vault_diamond_block> * 2
+        <item:the_vault:perfect_larimar>,
+        <item:the_vault:perfect_larimar>,
+        <item:the_vault:chromatic_steel_ingot>,
+        <item:the_vault:chromatic_steel_ingot>,
+        <item:the_vault:vault_diamond_block>,
+        <item:the_vault:vault_diamond_block>,
+        <item:the_vault:vault_diamond_block>,
+        <item:industrialforegoing:range_addon4>
     ],
     <fluid:industrialforegoing:pink_slime> * 3000,
     1000,
@@ -311,13 +315,14 @@ craftingTable.addShaped("fluid_laser_base", <item:industrialforegoing:fluid_lase
 <recipetype:industrialforegoing:dissolution_chamber>.addRecipe(
     "range_addon_7",
     [
-        <item:the_vault:perfect_larimar> * 3,
-        <item:the_vault:perfect_larimar> * 3,
-        <item:the_vault:chromatic_steel_ingot> * 3,
-        <item:the_vault:chromatic_steel_ingot> * 3,
-        <item:the_vault:vault_diamond_block> * 3,
-        <item:the_vault:vault_diamond_block> * 3,
-        <item:the_vault:vault_diamond_block> * 3
+        <item:the_vault:perfect_larimar>,
+        <item:the_vault:perfect_larimar>,
+        <item:the_vault:chromatic_steel_ingot>,
+        <item:the_vault:chromatic_steel_ingot>,
+        <item:the_vault:vault_diamond_block>,
+        <item:the_vault:vault_diamond_block>,
+        <item:the_vault:vault_diamond_block>,
+        <item:industrialforegoing:range_addon5>
     ],
     <fluid:industrialforegoing:pink_slime> * 4000,
     1200,
@@ -328,13 +333,14 @@ craftingTable.addShaped("fluid_laser_base", <item:industrialforegoing:fluid_lase
 <recipetype:industrialforegoing:dissolution_chamber>.addRecipe(
     "range_addon_8",
     [
-        <item:the_vault:perfect_larimar> * 4,
-        <item:the_vault:perfect_larimar> * 4,
+        <item:the_vault:perfect_larimar>,
+        <item:the_vault:perfect_larimar>,
         <item:the_vault:chromatic_steel_block>,
         <item:the_vault:chromatic_steel_block>,
-        <item:the_vault:vault_diamond_block> * 4,
-        <item:the_vault:vault_diamond_block> * 4,
-        <item:the_vault:vault_diamond_block> * 4
+        <item:the_vault:vault_diamond_block>,
+        <item:the_vault:vault_diamond_block>,
+        <item:the_vault:vault_diamond_block>,
+        <item:industrialforegoing:range_addon6>
     ],
     <fluid:industrialforegoing:pink_slime> * 5000,
     1400,
@@ -362,13 +368,14 @@ craftingTable.addShaped("fluid_laser_base", <item:industrialforegoing:fluid_lase
 <recipetype:industrialforegoing:dissolution_chamber>.addRecipe(
     "range_addon_10",
     [
-        <item:the_vault:gem_echo> * 2,
-        <item:the_vault:gem_echo> * 2,
-        <item:the_vault:chromatic_steel_block> * 2,
-        <item:the_vault:chromatic_steel_block> * 2,
-        <item:the_vault:gem_pog> * 2,
-        <item:the_vault:gem_pog> * 2,
-        <item:the_vault:gem_pog> * 2
+        <item:the_vault:gem_echo>,
+        <item:the_vault:gem_echo>,
+        <item:the_vault:chromatic_steel_block>,
+        <item:the_vault:chromatic_steel_block>,
+        <item:the_vault:gem_pog>,
+        <item:the_vault:gem_pog>,
+        <item:the_vault:gem_pog>,
+        <item:industrialforegoing:range_addon8>
     ],
     <fluid:industrialforegoing:pink_slime> * 7000,
     1800,
@@ -379,13 +386,14 @@ craftingTable.addShaped("fluid_laser_base", <item:industrialforegoing:fluid_lase
 <recipetype:industrialforegoing:dissolution_chamber>.addRecipe(
     "range_addon_11",
     [
-        <item:the_vault:gem_echo> * 3,
-        <item:the_vault:gem_echo> * 3,
-        <item:the_vault:chromatic_steel_block> * 3,
-        <item:the_vault:chromatic_steel_block> * 3,
-        <item:the_vault:gem_pog> * 3,
-        <item:the_vault:gem_pog> * 3,
-        <item:the_vault:gem_pog> * 3
+        <item:the_vault:gem_echo>,
+        <item:the_vault:gem_echo>,
+        <item:the_vault:chromatic_steel_block>,
+        <item:the_vault:chromatic_steel_block>,
+        <item:the_vault:gem_pog>,
+        <item:the_vault:gem_pog>,
+        <item:the_vault:gem_pog>,
+        <item:industrialforegoing:range_addon9>
     ],
     <fluid:industrialforegoing:pink_slime> * 8000,
     2000,
@@ -434,4 +442,20 @@ for gemId, gem in gems {
         [<item:the_vault:gem_larimar>, <item:the_vault:chromatic_iron_ingot>, <item:the_vault:gem_larimar>],
         [gem, <item:the_vault:gem_larimar>, gem]
     ]);
+}
+
+val dissolvedClusterGems = ["ashium", "bomignite", "gorginite", "iskallium", "petzanite", "sparkletine", "tubium", "upaline", "xenium"];
+
+for gemName in dissolvedClusterGems {
+    val clusterGemId = "the_vault:gem_" + gemName;
+    <recipetype:industrialforegoing:dissolution_chamber>.addJsonRecipe("cluster_" + gemName + "_dissolution", {
+        "type": "industrialforegoing:dissolution_chamber",
+        "input": [
+            {"item": clusterGemId}, {"item": clusterGemId}, {"item": clusterGemId}, {"item": clusterGemId},
+            {"item": "the_vault:perfect_black_opal"}, {"item": clusterGemId}, {"item": clusterGemId}, {"item": clusterGemId}
+        ],
+        "inputFluid": "{FluidName:\"industrialforegoing:latex\",Amount:250}",
+        "processingTime": 200,
+        "output": {"item": "the_vault:cluster_" + gemName, "count": 1}
+    });
 }

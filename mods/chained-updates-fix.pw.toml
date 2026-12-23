@@ -1,0 +1,13 @@
+name = "Chained Updates Fix"
+filename = "chainedupdatesfix-forge-1.18.2-1.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ec5d500dcda1276a0292fc2d018c7a37814fc201"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10030454
+project-id = 1788116

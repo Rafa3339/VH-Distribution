@@ -54,7 +54,7 @@ craftingTable.addShaped("chunky", <item:chunkymcchunkface:chunk_loader>, [
     [<item:minecraft:obsidian>, <item:the_vault:chromatic_steel_ingot>, <item:minecraft:obsidian>]
 ]);
 
-craftingTable.addShaped("cage_dust", <item:ispawner:cage_dust>, [
+craftingTable.addShaped("cage_dust", <item:the_vault:cage_dust>, [
     [<item:minecraft:air>, <item:the_vault:gem_larimar>, <item:minecraft:air>],
     [<item:the_vault:gem_larimar>, <item:the_vault:chromatic_steel_ingot>, <item:the_vault:gem_larimar>],
     [<item:minecraft:air>, <item:the_vault:gem_larimar>, <item:minecraft:air>]

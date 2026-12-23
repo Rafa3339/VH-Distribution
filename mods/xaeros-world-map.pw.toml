@@ -1,13 +1,13 @@
 name = "Xaero's World Map"
-filename = "XaerosWorldMap_1.39.12_Forge_1.18.2.jar"
+filename = "xaeroworldmap-forge-1.18.2-1.47.0.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "69b5286add68935ae2253e8a94029fb0b5b8cf8d"
+hash = "0161874d2f58fb59d2dafe90fee1e270c873c163"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 6778083
+file-id = 9067260
 project-id = 317780

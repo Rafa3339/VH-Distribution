@@ -60,3 +60,9 @@ craftingTable.addShaped("pc_compressed_slabs_to_stone", <item:pneumaticcraft:rei
     [<item:pneumaticcraft:turbine_blade>],
     1.5
 );
+
+<recipetype:pneumaticcraft:pressure_chamber>.addRecipe("vaulterite_ingot_pressing",
+    [<item:the_vault:gem_painite> * 3, <item:the_vault:vault_scrap> * 7],
+    [<item:the_vault:vaulterite_ingot> * 2],
+    3.0
+);

@@ -37,8 +37,8 @@
       "icon": "the_vault:gui/researches/mekanism_qio"
     },
     "Soul Harvester": {
-      "x": 490,
-      "y": 320,
+      "x": 440,
+      "y": 360,
       "frameType": "RECTANGULAR",
       "icon": "the_vault:gui/researches/soul_harvester"
     },
@@ -120,21 +120,33 @@
       "frameType": "RECTANGULAR",
       "icon": "the_vault:gui/researches/vault_compass"
     },
-    "Map Markers": {
+    "Lodestone": {
       "x": 440,
       "y": 280,
+      "frameType": "RECTANGULAR",
+      "icon": "the_vault:gui/researches/lodestone"
+    },
+    "Astrolabe": {
+      "x": 490,
+      "y": 280,
+      "frameType": "RECTANGULAR",
+      "icon": "the_vault:gui/researches/astrolabe"
+    },
+    "Map Markers": {
+      "x": 390,
+      "y": 320,
       "frameType": "RECTANGULAR",
       "icon": "the_vault:gui/researches/markers"
     },
     "Augment Crafting": {
-      "x": 440,
+      "x": 490,
       "y": 320,
       "frameType": "RECTANGULAR",
       "icon": "the_vault:gui/researches/augment_station"
     },
     "Vault Map": {
-      "x": 490,
-      "y": 280,
+      "x": 440,
+      "y": 320,
       "frameType": "RECTANGULAR",
       "icon": "the_vault:gui/researches/vault_map"
     },
@@ -312,12 +324,6 @@
       "y": 240,
       "frameType": "RECTANGULAR",
       "icon": "the_vault:gui/researches/brew"
-    },
-    "Vault Decks": {
-      "x": 390,
-      "y": 320,
-      "frameType": "RECTANGULAR",
-      "icon": "the_vault:gui/researches/vault_decks"
     }
   }
 }

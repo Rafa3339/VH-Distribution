@@ -84,6 +84,8 @@
         "Elevators",
         "Waystones",
         "Vault Compass",
+        "Lodestone",
+        "Astrolabe",
         "Altar Automation"
       ],
       "globalCostIncrease": 0.0,
@@ -111,11 +113,9 @@
         "Potions",
         "Mixtures",
         "Brews",
-        "Vault Compass",
         "Map Markers",
         "Augment Crafting",
         "Vault Map",
-        "Vault Decks",
         "Soul Harvester"
       ],
       "globalCostIncrease": 0.0,
